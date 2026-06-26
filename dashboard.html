@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DocuTrust Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <div class="logo">
+            🛡️ DocuTrust
+        </div>
+
+        <div class="user-info">
+            Welcome, <span id="username"></span>
+        </div>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h2 id="pdfCount">0</h2>
+            <p>PDFs Uploaded</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="chatCount">0</h2>
+            <p>Questions Asked</p>
+        </div>
+
+    </div>
+
+    <!-- MAIN DASHBOARD -->
+
+    <div class="dashboard">
+
+        <div class="welcome-card">
+
+            <h1>🚀 Welcome, <span id="username2"></span></h1>
+
+            <p>
+                AI-Powered Document Intelligence Platform
+            </p>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <h2>📄 DocuTrust AI Assistant</h2>
+
+            <p>
+                Upload PDFs, ask questions, retrieve
+                citation-based answers and manage
+                enterprise knowledge with AI.
+            </p>
+
+            <a href="index.html" class="open-btn">
+                Open AI Assistant
+            </a>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <h2>⚙️ Account</h2>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+    </div>
+
+<script>
+
+const username =
+    sessionStorage.getItem("userName");
+
+if(!username){
+    window.location.href = "login.html";
+}
+
+document.getElementById("username").innerText =
+    username;
+
+document.getElementById("username2").innerText =
+    username;
+
+function logout(){
+
+    sessionStorage.clear();
+
+    window.location.href =
+        "login.html";
+}
+
+</script>
+
+</body>
+</html>

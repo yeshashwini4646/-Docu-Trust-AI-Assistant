@@ -1,0 +1,24 @@
+DocuTrust-AI-Assistant/
+│
+├── backend/
+│   ├── api.py
+│   ├── auth.py
+│   ├── database.py
+│   ├── llm.py
+│   ├── main.py
+│   ├── mongodb.py
+│   ├── pdf_loader.py
+│   ├── rag.py
+│   └── requirements.txt   ✅ Create it here
+│
+├── frontend/
+│   ├── index.html
+│   ├── login.html
+│   ├── signup.html
+│   ├── dashboard.html
+│   ├── style.css
+│   ├── script.js
+│   └── auth.js
+│
+├── README.md
+└── .gitignore

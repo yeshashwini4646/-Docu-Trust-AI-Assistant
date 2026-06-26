@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocuTrust AI</title>
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LEFT PANEL -->
+        <div class="left-panel">
+
+            <h2>📄 Upload PDF</h2>
+
+            <input type="file" id="pdfFile">
+
+            <button onclick="uploadPDF()">
+                Upload
+            </button>
+
+            <div id="uploadStatus"></div>
+
+            <hr>
+
+            <!-- DOCUMENT LIBRARY -->
+            <h3>📚 Uploaded Documents</h3>
+
+            <div id="documentList">
+                Loading documents...
+            </div>
+
+            <hr>
+
+            <!-- AGENT LOGS -->
+            <h3>🤖 Agent Logs</h3>
+
+            <div id="logs">
+                Waiting for action...
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right-panel">
+
+            <h1>🛡️ DocuTrust AI Assistant</h1>
+
+            <p class="subtitle">
+                Enterprise RAG Platform with Citation-Based Answers
+            </p>
+
+            <div id="chatBox">
+
+                <div class="ai-msg">
+
+                    👋 Welcome to DocuTrust.
+
+                    <br><br>
+
+                    Upload one or more PDFs and ask questions about them.
+
+                    <br><br>
+
+                    Examples:
+
+                    <ul>
+                        <li>What skills does the candidate have?</li>
+                        <li>What projects are mentioned?</li>
+                        <li>What certifications are listed?</li>
+                        <li>Summarize all uploaded documents.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="question"
+                    placeholder="Ask about the document..."
+                >
+
+                <button onclick="askQuestion()">
+                    Ask
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
